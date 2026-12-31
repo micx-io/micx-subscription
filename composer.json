@@ -23,7 +23,7 @@
     "brace/mod-request-laminas": "*",
     "phore/hydrator": "*",
     "phore/http-client": "*",
-    "lack/subscription": "*",
+    "lack/subscription": "^1.3.2",
     "rudl/gitdb-lib": "*"
   },
   "require-dev": {
